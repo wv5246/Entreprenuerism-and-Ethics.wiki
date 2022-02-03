@@ -1,5 +1,3 @@
-Welcome to the Entreprenuerism-and-Ethics wiki!
-
 Item 1 : Business Plan (minimum 500 words)
 A. Company Name of Ficticious Company (make it a name you would like --treat this like a real startup). Remember this must be a tech company.
 B. Long-Term Vision Statement -
@@ -25,34 +23,3 @@ how to differentiate from other companies in the field?
 :
 
 F. Slogan - summary in 6 words or less the company's goals/objectives (here are some I have used for different research projects/labs: brining mobility to the low vision, human-centric vision solving real problems).
-Item 2 : Cultural Policy (minimum 150 words)
-A. Core Values - Give core values of company answering questions: How do you want to be thought off? What are the details of the core values of the company?
-B. Motivation - Give an understanding of the desired company culture by answering: What do you love? What do you fear?
-C. Summary: summary in 6 words or less the company's culture
-Example of Goggles Cultural Summary:
-
-Openness
-Innovation
-Excellence that comes with smartness
-Hands-on approach
-Small-company-family rapport
-Item 3 : Ethics Policy (minimum 500 words)
-Core Items - Enumerate the core items in your ethics policy and give details of each policy item and its meaning.
-Board - List 3 real people (maybe tech leaders) that you want on your board, a brief bio AND why you choose them for the board.
-TIPS on Ethics Policies
-Look at examples like Google Ethics policy 
- 
-
-Consider the following ideas from AI NOW report 2018:
-Expanding AI fairness byeond a focus on mathematics and statistical fairness toward issues of justice
-Accounting fo rthe many forms of labor required to create and maintain AI systems
-Committing to deeper interdisiplinarity in AI
-Analyzing race, gender and power in AI
-Developing new policy interventions and strategic litigation
-Building coalitions between researchers, civil society, and organizers within the technology sector
-
-Item 4 : Experimentation & Priorities
-A. Experimentation (to test OKRs of Strategry) - restate your Strategy from the Business Proposal in terms of a series of experiments that the company will perform to test ideas.EXPRESS in DETAIL how you can cheaply create prototype (does not have to be functional...think outside box) to use in your experiments. Tell what TOOLS can you use to create your experiments. Tell how can you involve potential customers in your experiments. These Experiments will implement the measurables to see if you are successfully achieving your goals (OKRs)
-B. Priorities- Give which experiment/hypothesis you will test first --as it is a high priority
-Item 5 : YouTube Presentation--give URL
- 
