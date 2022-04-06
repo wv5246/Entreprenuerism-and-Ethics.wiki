@@ -23,5 +23,6 @@ Core Values:  <br>
 B. Motivation: <br>
 Your Sepsis Alert is a company that is there to help keep an eye on patients and loved ones. Sepsis is a condition that is not always easily noticed, and often once it is noticed it can be too late to save the patient. We know that the healthcare industry can often be understaffed making it hard to provide round the clock monitoring to patients. Our mission is to bridge the gap between healthcare professionals and their patients.  By alerting healthcare professionals when the signs or symptoms of sepsis occur so that hospitals can provide treatment in a timely manner which gives the patient a better chance of surviving. <br>
  <br>
-C. Summary: 
+ <br>
+C. Summary:  <br>
 Providing the best care through innovation.
