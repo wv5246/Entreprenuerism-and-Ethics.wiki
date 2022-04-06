@@ -1,9 +1,9 @@
-A. Core Values:
-How do we want to be thought of?
+A. **Core Values:**<br>
+How do we want to be thought of?<br>
 Your Sepsis Alert wants to be thought of as a company that is focused on providing the best quality product, to allow healthcare professionals to provide the highest quality healthcare that they can provide for their patients. <br>
  <br>
  
-Core Values:  <br>
+**Core Values:**  <br>
 &nbsp;&nbsp;&nbsp;&nbsp; Honesty and Integrity:  <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Act with uncompromising honesty and integrity in everything we do. <br>
 &nbsp;&nbsp;&nbsp;&nbsp;Compassion:  <br>
@@ -20,9 +20,9 @@ Core Values:  <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;We are purpose driven, always challenging ourselves, and dedicated to serving something beyond ourselves. <br>
  <br>
  <br>
-B. Motivation: <br>
+**B. Motivation:** <br>
 Your Sepsis Alert is a company that is there to help keep an eye on patients and loved ones. Sepsis is a condition that is not always easily noticed, and often once it is noticed it can be too late to save the patient. We know that the healthcare industry can often be understaffed making it hard to provide round the clock monitoring to patients. Our mission is to bridge the gap between healthcare professionals and their patients.  By alerting healthcare professionals when the signs or symptoms of sepsis occur so that hospitals can provide treatment in a timely manner which gives the patient a better chance of surviving. <br>
  <br>
  <br>
-C. Summary:  <br>
+**C. Summary:**  <br>
 Providing the best care through innovation.
