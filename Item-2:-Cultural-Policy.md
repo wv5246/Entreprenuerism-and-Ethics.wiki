@@ -9,8 +9,7 @@ Core Values:  <br>
     Compassion:  <br>
         We are kind and caring to everyone we encounter. <br>
     Teamwork and Respect:  <br>
-        We achieve more when we collaborate and all work together, we value and develop our employees’ diverse talents, initiative and leadership. Our     
-        company is a place where every great idea can be heard. <br>
+        We achieve more when we collaborate and all work together, we value and develop our employees’ diverse talents, initiative and leadership. Our    company is a place where every great idea can be heard. <br>
     Learning and Humility:  <br>
         No one has all the answers, humility and continuous learning will lead us on the right road to become something great. <br>
     Quality:  <br>
