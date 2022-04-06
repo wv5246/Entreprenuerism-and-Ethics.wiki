@@ -1,4 +1,4 @@
-#A. **Core Values:**<br>
+# A. **Core Values:**<br>
 How do we want to be thought of?<br>
 Your Sepsis Alert wants to be thought of as a company that is focused on providing the best quality product, to allow healthcare professionals to provide the highest quality healthcare that they can provide for their patients. <br>
  <br>
