@@ -1,26 +1,26 @@
 A. Core Values:
 How do we want to be thought of?
 Your Sepsis Alert wants to be thought of as a company that is focused on providing the best quality product, to allow healthcare professionals to provide the highest quality healthcare that they can provide for their patients.
-
-Core Values: 
-    Honesty and Integrity: 
-        Act with uncompromising honesty and integrity in everything we do.
-    Compassion: 
-        We are kind and caring to everyone we encounter.
-    Teamwork and Respect: 
+ <br>
+Core Values:  <br>
+    Honesty and Integrity:  <br>
+        Act with uncompromising honesty and integrity in everything we do. <br>
+    Compassion:  <br>
+        We are kind and caring to everyone we encounter. <br>
+    Teamwork and Respect:  <br>
         We achieve more when we collaborate and all work together, we value and develop our employees’ diverse talents, initiative and leadership. Our     
-        company is a place where every great idea can be heard.
-    Learning and Humility: 
-        No one has all the answers, humility and continuous learning will lead us on the right road to become something great.
-    Quality: 
-        Our products, our partner companies, and the way our company operates must be maintained at the highest level. 
-    Passion: 
-        Joy not only for our work, but to help those around us, allows us to be bold, innovative, and creative.
-    Innovation: 
-        We are purpose driven, always challenging ourselves, and dedicated to serving something beyond ourselves.
-
-B. Motivation:
-Your Sepsis Alert is a company that is there to help keep an eye on patients and loved ones. Sepsis is a condition that is not always easily noticed, and often once it is noticed it can be too late to save the patient. We know that the healthcare industry can often be understaffed making it hard to provide round the clock monitoring to patients. Our mission is to bridge the gap between healthcare professionals and their patients.  By alerting healthcare professionals when the signs or symptoms of sepsis occur so that hospitals can provide treatment in a timely manner which gives the patient a better chance of surviving.
-
+        company is a place where every great idea can be heard. <br>
+    Learning and Humility:  <br>
+        No one has all the answers, humility and continuous learning will lead us on the right road to become something great. <br>
+    Quality:  <br>
+        Our products, our partner companies, and the way our company operates must be maintained at the highest level.  <br>
+    Passion:  <br>
+        Joy not only for our work, but to help those around us, allows us to be bold, innovative, and creative. <br>
+    Innovation:  <br>
+        We are purpose driven, always challenging ourselves, and dedicated to serving something beyond ourselves. <br>
+ <br>
+B. Motivation: <br>
+Your Sepsis Alert is a company that is there to help keep an eye on patients and loved ones. Sepsis is a condition that is not always easily noticed, and often once it is noticed it can be too late to save the patient. We know that the healthcare industry can often be understaffed making it hard to provide round the clock monitoring to patients. Our mission is to bridge the gap between healthcare professionals and their patients.  By alerting healthcare professionals when the signs or symptoms of sepsis occur so that hospitals can provide treatment in a timely manner which gives the patient a better chance of surviving. <br>
+ <br>
 C. Summary: 
 Providing the best care through innovation.
