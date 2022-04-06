@@ -1,7 +1,8 @@
 A. Core Values:
 How do we want to be thought of?
-Your Sepsis Alert wants to be thought of as a company that is focused on providing the best quality product, to allow healthcare professionals to provide the highest quality healthcare that they can provide for their patients.
+Your Sepsis Alert wants to be thought of as a company that is focused on providing the best quality product, to allow healthcare professionals to provide the highest quality healthcare that they can provide for their patients. <br>
  <br>
+ 
 Core Values:  <br>
     Honesty and Integrity:  <br>
         Act with uncompromising honesty and integrity in everything we do. <br>
