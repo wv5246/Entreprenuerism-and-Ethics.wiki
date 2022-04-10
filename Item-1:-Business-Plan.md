@@ -18,7 +18,7 @@ Give REAL ideas not fake ones.   Mention real companies and provide links to the
 
 # D. Team
 Give a picture and a biography for each person in the leadership of your company (which are your groupmates) and discuss their strengths as it i relates to the formation of this startup tech company. Read this for more detailed discussion and example.
-# E. Strategy: 
+# E. Strategy 
 for next 3 to 5 years. In addition, please share at least one case studyu of the closest potential competitor and what you learned from it in terms of maximizing the startups potential for the future.
 key milestones/checkpoints described by OKRs (read here about OKRS w/ Examples) as it relates to the tech product/service your company will offer.
 how to measure success metrics/measurables on your OKRs for your company. Read here about OKRs and Examples -- note Later in Item 4 you will describe experiements you will create to measure the success of your OKRs
