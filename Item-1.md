@@ -1,5 +1,6 @@
 Item 1 : Business Plan (minimum 500 words)
-# A. Company Name of Ficticious Company (make it a name you would like --treat this like a real startup). Remember this must be a tech company.
+# A. Company Name
+ of Ficticious Company (make it a name you would like --treat this like a real startup). Remember this must be a tech company.
 # B. Long-Term Vision Statement -
 what are the goals?
 where did your idea come from ( a class, a job, a need)?
@@ -15,11 +16,14 @@ special conferences, trade meetings where you could present your product/service
 give aways, hackathons, promotional deals, etc.
 Give REAL ideas not fake ones.   Mention real companies and provide links to their homepage.   For venture capital (VC) give websites and discuss why THAT VC would be interested in YOUR startup (they specialize in human computing and your headphones would fit the profile of there past investments),  Special conferences & how they fit with YOUR product/service and give URL
 
-# D. Teams - Give a picture and a biography for each person in the leadership of your company (which are your groupmates) and discuss their strengths as it i relates to the formation of this startup tech company. Read this for more detailed discussion and example.
-# E. Strategy: for next 3 to 5 years. In addition, please share at least one case studyu of the closest potential competitor and what you learned from it in terms of maximizing the startups potential for the future.
+# D. Teams - 
+Give a picture and a biography for each person in the leadership of your company (which are your groupmates) and discuss their strengths as it i relates to the formation of this startup tech company. Read this for more detailed discussion and example.
+# E. Strategy: 
+for next 3 to 5 years. In addition, please share at least one case studyu of the closest potential competitor and what you learned from it in terms of maximizing the startups potential for the future.
 key milestones/checkpoints described by OKRs (read here about OKRS w/ Examples) as it relates to the tech product/service your company will offer.
 how to measure success metrics/measurables on your OKRs for your company. Read here about OKRs and Examples -- note Later in Item 4 you will describe experiements you will create to measure the success of your OKRs
 how to differentiate from other companies in the field?
 :
 
-# F. Slogan - summary in 6 words or less the company's goals/objectives (here are some I have used for different research projects/labs: brining mobility to the low vision, human-centric vision solving real problems).
+# F. Slogan 
+- summary in 6 words or less the company's goals/objectives (here are some I have used for different research projects/labs: brining mobility to the low vision, human-centric vision solving real problems).
