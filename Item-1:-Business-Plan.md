@@ -1,13 +1,13 @@
 Item 1 : Business Plan (minimum 500 words)
 # A. Company Name
  of Ficticious Company (make it a name you would like --treat this like a real startup). Remember this must be a tech company.
-# B. Long-Term Vision Statement -
+# B. Long-Term Vision Statement
 what are the goals?
 where did your idea come from ( a class, a job, a need)?
 what is the purpose, values and mission? List 2 or 3 key questions that will guide the startup's choices. These should be essential questions that serve as touchstones to direct your companies efforts. For instance, how can the startup have impact? What engages our passions?
  
 
-# C. External opportunites that exist -
+# C. External opportunites that exist
 here are some ideas you may consider:
 Opportunities like co-marketing (i.e. how your new headphones work great with nike shoes for a great workout)
 funding opportunities you found (through government, VCs, Angel investors,etc), 
@@ -16,7 +16,7 @@ special conferences, trade meetings where you could present your product/service
 give aways, hackathons, promotional deals, etc.
 Give REAL ideas not fake ones.   Mention real companies and provide links to their homepage.   For venture capital (VC) give websites and discuss why THAT VC would be interested in YOUR startup (they specialize in human computing and your headphones would fit the profile of there past investments),  Special conferences & how they fit with YOUR product/service and give URL
 
-# D. Teams - 
+# D. Team
 Give a picture and a biography for each person in the leadership of your company (which are your groupmates) and discuss their strengths as it i relates to the formation of this startup tech company. Read this for more detailed discussion and example.
 # E. Strategy: 
 for next 3 to 5 years. In addition, please share at least one case studyu of the closest potential competitor and what you learned from it in terms of maximizing the startups potential for the future.
