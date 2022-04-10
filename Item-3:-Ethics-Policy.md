@@ -1,8 +1,8 @@
 Item 3 : Ethics Policy (minimum 500 words)
-#Core Items
- - Enumerate the core items in your ethics policy and give details of each policy item and its meaning.
+# Core Items
+Enumerate the core items in your ethics policy and give details of each policy item and its meaning.
 # Board 
-- List 3 real people (maybe tech leaders) that you want on your board, a brief bio AND why you choose them for the board.
+List 3 real people (maybe tech leaders) that you want on your board, a brief bio AND why you choose them for the board.
 TIPS on Ethics Policies
 Look at examples like Google Ethics policy 
  
