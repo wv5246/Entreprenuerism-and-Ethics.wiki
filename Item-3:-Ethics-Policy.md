@@ -5,7 +5,8 @@ Enumerate the core items in your ethics policy and give details of each policy i
 List 3 real people (maybe tech leaders) that you want on your board, a brief bio AND why you choose them for the board.
 TIPS on Ethics Policies
 Look at examples like Google Ethics policy 
- 
+
+- Nancy Ham, CEO of WebPT,  Honored twice by Health Data Management as one of the 25 Most Powerful Women Thought Leaders in Health IT. BA in econ from Duke, and MBA from University of South Carolina.
 
 Consider the following ideas from AI NOW report 2018:
 Expanding AI fairness byeond a focus on mathematics and statistical fairness toward issues of justice
