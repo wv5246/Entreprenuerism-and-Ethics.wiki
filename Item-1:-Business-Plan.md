@@ -30,7 +30,7 @@ give aways, hackathons, promotional deals, etc.
 
 ## Co-Development Opportunities
 
-## Conferences and Competitions:
+## Conferences and Competitions
 **IMSH: International Meeting on Simulation in Healthcare** <br>
 A scientific conference that explores the latest innovations and best practices in healthcare simulation that healthcare professionals need to advance their skills, impact change in delivery system and practice, and, ultimately, to improve patient safety.<br><br>
 **AIMed Global Summit**<br>
