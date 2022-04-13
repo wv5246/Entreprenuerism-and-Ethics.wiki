@@ -9,7 +9,7 @@ Your Sepsis Alert wants to be thought of as a company that is focused on providi
 - Compassion:  <br>
 &nbsp;&nbsp;&nbsp;&nbsp; We are kind and caring to everyone we encounter. <br><br>
 - Teamwork and Respect:  <br>
-&nbsp;&nbsp;&nbsp;&nbsp; We achieve more when we collaborate and all work together, we value and develop our employees’ diverse talents, &nbsp;&nbsp;&nbsp;&nbsp; initiative and leadership. Our company is a place where every great idea can be heard. <br><br>
+&nbsp;&nbsp;&nbsp;&nbsp; We achieve more when we collaborate and all work together, we value and develop our employees’ diverse talents, &nbsp;&nbsp;&nbsp;&nbsp;initiative and leadership. Our company is a place where every great idea can be heard. <br><br>
 - Learning and Humility:  <br>
 &nbsp;&nbsp;&nbsp;&nbsp; No one has all the answers, humility and continuous learning will lead us on the right road to become something great. <br><br>
 - Quality:  <br>
