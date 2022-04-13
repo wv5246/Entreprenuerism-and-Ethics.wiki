@@ -7,6 +7,7 @@ Item 4 : Experimentation & Priorities
 * Using different cleansing items to prevent infection from a finger-prick sepsis detector
 * We should test people with different blood types and blood-related illnesses other than sepsis to see hows it affects them
 <br> 
+
 ## Prototypes
 * A blood-sample sepsis tester requires high level technology, but sepsis can be detected through other methods. For our prototype, we will use Arduino UNO, a popular open source microcontroller board that can be paired with a breadboard and programmed using Arduino’s own IDE using its open sourced programming language. Four sensors will be used for this initial prototype — they will detect pulse, skin temperature, flex, and Bluetooth.
 * The pulse sensor will be obtained from World’s Famous Electronics on Sparkfun. Installing the sensor’s library from its website is essential in programming the sensor. For example, its library can easily program the sensor to find the beats per minute after connecting it to the breadboard. 
