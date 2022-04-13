@@ -3,7 +3,7 @@
 Your Sepsis Alert wants to be thought of as a company that is focused on providing the best quality product, to allow healthcare professionals to provide the highest quality healthcare that they can provide for their patients. 
 <br>
 
-**Core Values:**  <br>
+**Core Values:** 
 - Honesty and Integrity:  <br>
     * Act with uncompromising honesty and integrity in everything we do. <br>
 - Compassion:  <br>
