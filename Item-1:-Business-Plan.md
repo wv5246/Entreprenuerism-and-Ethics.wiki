@@ -10,7 +10,8 @@ Item 1 : Business Plan (minimum 500 words)
 * Decrease hospital stay (financial, physical and mental benefits)
 * Immediate intervention from medical professionals
 ## Inspiration
-## Purpose, Values, and our Mission
+Working as a Quality Data Analyst at the Hospital, my team recognized that a lot of patients with blood infection died because of late sepsis event recognition. We decided to collect data from patients' EMRs and analyze it. We saw a pattern between late recognition and untimely treatment and increased mortality due to sepsis. My proposition for a business idea was to create an application or device to help recognize sepsis events immediately and treat it in a timely manner. I feel like medical facilities need it to avoid complications, mortality and financial drawbacks due to sepsis. - Alena  
+## Purpose, Values, and our Mission 
 what are the goals?
 where did your idea come from ( a class, a job, a need)?
 what is the purpose, values and mission? List 2 or 3 key questions that will guide the startup's choices. These should be essential questions that serve as touchstones to direct your companies efforts. For instance, how can the startup have impact? What engages our passions?
