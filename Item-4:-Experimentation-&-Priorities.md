@@ -6,7 +6,7 @@ Item 4 : Experimentation & Priorities
 * Trying blood scanners vs heart rate and body temperature readers on the same body over time and checking which is more efficient
 * Using different cleansing items to prevent infection from a finger-prick sepsis detector
 * We should test people with different blood types and blood-related illnesses other than sepsis to see hows it affects them
-<br> 
+
 
 ## Prototypes
 * A blood-sample sepsis tester requires high level technology, but sepsis can be detected through other methods. For our prototype, we will use Arduino UNO, a popular open source microcontroller board that can be paired with a breadboard and programmed using Arduino’s own IDE using its open sourced programming language. Four sensors will be used for this initial prototype — they will detect pulse, skin temperature, flex, and Bluetooth.
@@ -17,7 +17,15 @@ Item 4 : Experimentation & Priorities
 * To summarize, all four sensors will be connected to a breadboard and Arduino will successfully allow communicating with a mobile app.
 * For a blood-scanner prototype, we will aim for a non-invasive format. Instead of finger-pricking, our device will use a laser created through a fiber optic cable, which could look at the user’s blood when their skin is pressed against the device. More specifically, it uses a light source and a photo-detector at the surface of skin to measure the volumetric variations of blood circulation. This technology was created in 2018 by a group of researchers at the University of Missouri and MIT. The prototype will be a foldable device, with the top being a screen showing the results, and the bottom being the scanner, which the user keeps their finger or wrist on in order for the device’s scanner to look at the blood. Other devices with this technology require the user to keep their hand on the scanner for one minute, but we will look to cut the time by half.The prototype will be run by a battery, which we hope to have a 3-year lifespan. One feature this prototype could have is the statistics of every scan could be sent to our company in order for us to improve the device’s accuracy.
 ## Tools
+* Customers who can help test our prototypes
+* Prewritten programs to assist our scanners and body performance
+* Technology kits that can help easily set up prototypes
+
 ## Customers
+* Placing sepsis stations in pharmacies
+* Send kits to customers who are willing to test our product. We can use these people to help vouch for our product’s success in marketing
+* Set up a website to allow potential customers to give input for improvements the the product
+
 restate your Strategy from the Business Proposal in terms of a series of experiments that the company will perform to test ideas.EXPRESS in DETAIL how you can cheaply create prototype (does not have to be functional...think outside box) to use in your experiments. Tell what TOOLS can you use to create your experiments. Tell how can you involve potential customers in your experiments. These Experiments will implement the measurables to see if you are successfully achieving your goals (OKRs)
 # B. Priorities
 * Testing blood scanners in different parts of the body to see if placement matters
