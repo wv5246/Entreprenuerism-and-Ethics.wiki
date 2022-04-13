@@ -7,7 +7,7 @@ TIPS on Ethics Policies
 Look at examples like Google Ethics policy 
 <br>
 ![](https://github.com/wv5246/Entreprenuerism-and-Ethics/blob/main/Wiki%20Images/16.-Nancy-Ham.jpeg)
-- Nancy Ham, CEO of WebPT, Nancy has a passion for promoting innovation in healthcare. Honored twice by Health Data Management as one of the 25 Most Powerful Women Thought Leaders in Health IT. BA in econ from Duke, and MBA from University of South Carolina. She has lead WebPT through major achievements including reaching a 40 percent market share, launching several new product innovations, and executing two significant acquisitions.  Prior to being CEO of WebPT she was CEO of med tech companies such as: Healthagen Population Health Solutions, as well MedVentitive.  She also serves in several board and advisory roles for Blue Cross Blue Shield of Arizona, Arizona Commerce Authority, and HLM Venture Capital
+- Nancy Ham, CEO of WebPT, Nancy has a passion for promoting innovation in healthcare. Honored twice by Health Data Management as one of the 25 Most Powerful Women Thought Leaders in Health IT. BA in econ from Duke, and MBA from University of South Carolina. She has led WebPT through major achievements including reaching a 40 percent market share, launching several new product innovations, and executing two significant acquisitions.  Prior to being CEO of WebPT she was CEO of med tech companies such as: Healthagen Population Health Solutions, as well MedVentitive.  She also serves in several board and advisory roles for Blue Cross Blue Shield of Arizona, Arizona Commerce Authority, and HLM Venture Capital
 
 Consider the following ideas from AI NOW report 2018:
 Expanding AI fairness byeond a focus on mathematics and statistical fairness toward issues of justice
