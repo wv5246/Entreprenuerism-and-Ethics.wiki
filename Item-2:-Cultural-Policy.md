@@ -6,17 +6,17 @@ Your Sepsis Alert wants to be thought of as a company that is focused on providi
 **Core Values:**  <br>
 - Honesty and Integrity:  <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Act with uncompromising honesty and integrity in everything we do. <br>
-&nbsp;&nbsp;&nbsp;&nbsp;Compassion:  <br>
+- Compassion:  <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;We are kind and caring to everyone we encounter. <br>
-&nbsp;&nbsp;&nbsp;&nbsp;Teamwork and Respect:  <br>
+- Teamwork and Respect:  <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;We achieve more when we collaborate and all work together, we value and develop our employees’ diverse talents, &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;initiative and leadership. Our company is a place where every great idea can be heard. <br>
-&nbsp;&nbsp;&nbsp;&nbsp;Learning and Humility:  <br>
+- Learning and Humility:  <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;No one has all the answers, humility and continuous learning will lead us on the right road to become something great. <br>
-&nbsp;&nbsp;&nbsp;&nbsp;Quality:  <br>
+- Quality:  <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Our products, our partner companies, and the way our company operates must be maintained at the highest level.  <br>
-&nbsp;&nbsp;&nbsp;&nbsp;Passion:  <br>
+- Passion:  <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Joy not only for our work, but to help those around us, allows us to be bold, innovative, and creative. <br>
-&nbsp;&nbsp;&nbsp;&nbsp;Innovation:  <br>
+- Innovation:  <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;We are purpose driven, always challenging ourselves, and dedicated to serving something beyond ourselves. <br>
 
 # **B. Motivation** <br>
