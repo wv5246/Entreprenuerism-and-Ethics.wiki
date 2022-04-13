@@ -38,7 +38,7 @@ Healthcare event that brings 750+ medical professionals together to drive the ne
 **CES: Computer Entertainment Show Digital Health**<br>
 The most influential tech event in the world—the proving grounds for breakthrough technology and innovators. An event where the world’s biggest brands do business and meet new partners, and the sharpest innovators hit the stage to discover the tools and technologies lowering the cost, improving health equity, and saving lives.<br><br>
 **ViVE**<br>
-An event where C-suite executives, senior digital health leaders and buyers, health startups and investors, government and solution providers attend to advance healthcare. Leaders who are shaping tech enabled healthcare and addressing key issues in digital health innovation. This is an event that brings exclusive high quality education and networking opportunities. Discover what the best minds in healthcare can create together <br>
+An event where C-suite executives, senior digital health leaders and buyers, health startups and investors, government and solution providers attend to advance healthcare. Leaders who are shaping tech enabled healthcare and addressing key issues in digital health innovation. This is an event that brings exclusive high quality education and networking opportunities. Discover what the best minds in healthcare can create together <br><br>
 **iGEM Competition**<br>
 Independent non profit organization dedicated to the advancement of synthetic biology education and competition. An annual worldwide synthetic biology event aimed at undergraduate university students. Teams can engage with stakeholders and their local communities and each other through collaboration. <br><br>
  
