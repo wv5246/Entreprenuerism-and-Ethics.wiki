@@ -3,6 +3,12 @@ Item 1 : Business Plan (minimum 500 words)
  of Ficticious Company (make it a name you would like --treat this like a real startup). Remember this must be a tech company.
 # B. Long-Term Vision Statement
 ## Goals
+* Prevention of Blood Infection
+* Timely recognition of sepsis event
+* Decrease mortality and complications due to sepsis
+* Respond to sepsis event in real time
+* Decrease hospital stay (financial, physical and mental benefits)
+* Immediate intervention from medical professionals
 ## Inspiration
 ## Purpose, Values, and our Mission
 what are the goals?
