@@ -17,15 +17,15 @@ give aways, hackathons, promotional deals, etc.
 
 
 ## Conferences and Competitions:
-IMSH: International Meeting on Simulation in Healthcare
+# IMSH: International Meeting on Simulation in Healthcare
 A scientific conference that explores the latest innovations and best practices in healthcare simulation that healthcare professionals need to advance their skills, impact change in delivery system and practice, and, ultimately, to improve patient safety.
-AIMed Global Summit: 
+# AIMed Global Summit: 
 Healthcare event that brings 750+ medical professionals together to drive the next generation of healthcare innovation. An event where people can compare and learn about the most innovative smart health solutions alongside larger brands such as GE Healthcare, Guerbet, Fujifilm, and IBM Watson Health
-CES: Computer Entertainment Show Digital Health
+# CES: Computer Entertainment Show Digital Health
 The most influential tech event in the world—the proving grounds for breakthrough technology and innovators. An event where the world’s biggest brands do business and meet new partners, and the sharpest innovators hit the stage to discover the tools and technologies lowering the cost, improving health equity, and saving lives.
-ViVE:
+# ViVE:
 An event where C-suite executives, senior digital health leaders and buyers, health startups and investors, government and solution providers attend to advance healthcare. Leaders who are shaping tech enabled healthcare and addressing key issues in digital health innovation. This is an event that brings exclusive high quality education and networking opportunities. Discover what the best minds in healthcare can create together 
-iGEM Competition: 
+# iGEM Competition: 
 Independent non profit organization dedicated to the advancement of synthetic biology education and competition. An annual worldwide synthetic biology event aimed at undergraduate university students. Teams can engage with stakeholders and their local communities and each other through collaboration. 
  
 Give REAL ideas not fake ones.   Mention real companies and provide links to their homepage.   For venture capital (VC) give websites and discuss why THAT VC would be interested in YOUR startup (they specialize in human computing and your headphones would fit the profile of there past investments),  Special conferences & how they fit with YOUR product/service and give URL
