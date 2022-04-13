@@ -2,6 +2,9 @@ Item 1 : Business Plan (minimum 500 words)
 # A. Company Name
  of Ficticious Company (make it a name you would like --treat this like a real startup). Remember this must be a tech company.
 # B. Long-Term Vision Statement
+## Goals:
+## Inspiration:
+## Purpose, Values, and our Mission
 what are the goals?
 where did your idea come from ( a class, a job, a need)?
 what is the purpose, values and mission? List 2 or 3 key questions that will guide the startup's choices. These should be essential questions that serve as touchstones to direct your companies efforts. For instance, how can the startup have impact? What engages our passions?
