@@ -17,7 +17,10 @@ funding opportunities you found (through government, VCs, Angel investors,etc),
 co-development possibilities with other companies  (maybe you can make a nike version of your headphones)
 special conferences, trade meetings where you could present your product/service
 give aways, hackathons, promotional deals, etc.
+## Co-Marketing Opportunities
+## Investors and Funding
 
+## Co-Development Opportunities
 
 ## Conferences and Competitions:
 **IMSH: International Meeting on Simulation in Healthcare** <br>
