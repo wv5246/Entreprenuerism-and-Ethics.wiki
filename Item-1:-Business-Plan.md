@@ -3,6 +3,7 @@ Item 1 : Business Plan (minimum 500 words)
 **Your Sepsis Alert**
 # B. Long-Term Vision Statement
 ## Goals
+* To create an easy to use digital application that detects sepsis symptoms in hospital patients
 * Prevention of Blood Infection
 * Timely recognition of sepsis event
 * Decrease mortality and complications due to sepsis
