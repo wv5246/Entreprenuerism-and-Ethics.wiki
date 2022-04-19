@@ -1,6 +1,5 @@
 Item 1 : Business Plan (minimum 500 words)
 # A. Company Name: Your Sepsis Alert
- of Ficticious Company (make it a name you would like --treat this like a real startup). Remember this must be a tech company. <br>
 **Your Sepsis Alert**
 # B. Long-Term Vision Statement
 ## Goals
