@@ -11,7 +11,7 @@ Your Sepsis Alert wants to be thought of as a company that is focused on providi
 - **Teamwork and Respect**:  <br>
     * We achieve more when we collaborate and all work together, we value and develop our employees’ diverse talents, initiative and leadership. Our company is a place where every great idea can be heard. <br>
 - **Learning and Humility**:  <br>
-    * No one has all the answers, humility and continuous learning will lead us on the right road to become something great. <br>
+    * No one has all the answers, humility and continuous learning will lead us on the right path to become something great. <br>
 - **Quality**:  <br>
     * Our products, our partner companies, and the way our company operates must be maintained at the highest level.  <br>
 - **Passion**:  <br>
