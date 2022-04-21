@@ -22,7 +22,7 @@ Item 4 : Experimentation & Priorities
 * Technology kits that can help easily set up prototypes
 
 ## Customers
-* Placing sepsis stations in pharmacies
+* Placing sepsis stations in hospitals
 * Send kits to customers who are willing to test our product. We can use these people to help vouch for our product’s success in marketing
 * Set up a website to allow potential customers to give input for improvements the the product
 
