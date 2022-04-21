@@ -4,19 +4,19 @@ Your Sepsis Alert wants to be thought of as a company that is focused on providi
 <br>
 
 **Core Values:** 
-- Honesty and Integrity:  <br>
+- **Honesty and Integrity**:  <br>
     * Act with uncompromising honesty and integrity in everything we do. <br>
-- Compassion:  <br>
+- **Compassion**:  <br>
     * We are kind and caring to everyone we encounter. <br>
-- Teamwork and Respect:  <br>
+- **Teamwork and Respect**:  <br>
     * We achieve more when we collaborate and all work together, we value and develop our employees’ diverse talents, initiative and leadership. Our company is a place where every great idea can be heard. <br>
-- Learning and Humility:  <br>
+- **Learning and Humility**:  <br>
     * No one has all the answers, humility and continuous learning will lead us on the right road to become something great. <br>
-- Quality:  <br>
+- **Quality**:  <br>
     * Our products, our partner companies, and the way our company operates must be maintained at the highest level.  <br>
-- Passion:  <br>
+- **Passion**:  <br>
     * Joy not only for our work, but to help those around us, allows us to be bold, innovative, and creative. <br>
-- Innovation:  <br>
+- **Innovation**:  <br>
     * We are purpose driven, always challenging ourselves, and dedicated to serving something beyond ourselves. <br>
 
 # **B. Motivation** <br>
