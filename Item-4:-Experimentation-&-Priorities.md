@@ -1,5 +1,5 @@
 Item 4 : Experimentation & Priorities
-# A. Experimentation (to test OKRs of Strategry)
+# A. Experimentation
 ## Experiments
 * Testing blood scanners in different parts of the body to see if placement matters
 * Create various versions of an app to connect to the scanners and readers in our prototypes. Try visually based information (graphs, heart monitors) vs statistics
