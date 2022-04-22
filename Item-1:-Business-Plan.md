@@ -33,6 +33,7 @@ Give REAL ideas not fake ones.   Mention real companies and provide links to the
 
 ## Conferences and Competitions
 **IMSH: International Meeting on Simulation in Healthcare** <br>
+[IMSH: International Meeting on Simulation in Healthcare](https://imsh2022.org/)
 A scientific conference that explores the latest innovations and best practices in healthcare simulation that healthcare professionals need to advance their skills, impact change in delivery system and practice, and, ultimately, to improve patient safety.<br><br>
 **AIMed Global Summit**<br>
 Healthcare event that brings 750+ medical professionals together to drive the next generation of healthcare innovation. An event where people can compare and learn about the most innovative smart health solutions alongside larger brands such as GE Healthcare, Guerbet, Fujifilm, and IBM Watson Health<br><br>
