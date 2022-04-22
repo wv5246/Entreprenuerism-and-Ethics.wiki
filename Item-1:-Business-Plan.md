@@ -35,7 +35,7 @@ Give REAL ideas not fake ones.   Mention real companies and provide links to the
 [**IMSH: International Meeting on Simulation in Healthcare**](https://imsh2022.org/) <br>
 A scientific conference that explores the latest innovations and best practices in healthcare simulation that healthcare professionals need to advance their skills, impact change in delivery system and practice, and, ultimately, to improve patient safety.<br><br>
 [**AIMed Global Summit**](https://ai-med.io/all-events/global-summits/)<br>
-Healthcare event that brings 750+ medical professionals together to drive the next generation of healthcare innovation. An event where people can compare and learn about the most innovative smart health solutions alongside larger brands such as GE Healthcare, Guerbet, Fujifilm, and IBM Watson Health<br><br>
+A healthcare event that brings 750+ medical professionals together to drive the next generation of healthcare innovation. An event where people can compare and learn about the most innovative smart health solutions alongside larger brands such as GE Healthcare, Guerbet, Fujifilm, and IBM Watson Health<br><br>
 [**CES: Computer Entertainment Show Digital Health**](https://www.ces.tech/Topics/Health-Wellness/Digital-Health.aspx)<br>
 The most influential tech event in the world—the proving grounds for breakthrough technology and innovators. An event where the world’s biggest brands do business and meet new partners, and the sharpest innovators hit the stage to discover the tools and technologies lowering the cost, improving health equity, and saving lives.<br><br>
 [**ViVE**](https://www.viveevent.com/)<br>
