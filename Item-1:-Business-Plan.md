@@ -32,18 +32,15 @@ Give REAL ideas not fake ones.   Mention real companies and provide links to the
 ## Co-Development Opportunities
 
 ## Conferences and Competitions
-**IMSH: International Meeting on Simulation in Healthcare** <br>
-[IMSH: International Meeting on Simulation in Healthcare](https://imsh2022.org/) <br>
+[**IMSH: International Meeting on Simulation in Healthcare**](https://imsh2022.org/) <br>
 A scientific conference that explores the latest innovations and best practices in healthcare simulation that healthcare professionals need to advance their skills, impact change in delivery system and practice, and, ultimately, to improve patient safety.<br><br>
-**AIMed Global Summit**<br>
-[**AIMed Global Summit**](https://ai-med.io/all-events/global-summits/)
+[**AIMed Global Summit**](https://ai-med.io/all-events/global-summits/)<br>
 Healthcare event that brings 750+ medical professionals together to drive the next generation of healthcare innovation. An event where people can compare and learn about the most innovative smart health solutions alongside larger brands such as GE Healthcare, Guerbet, Fujifilm, and IBM Watson Health<br><br>
-**CES: Computer Entertainment Show Digital Health**<br>
-
+[**CES: Computer Entertainment Show Digital Health**](https://www.ces.tech/Topics/Health-Wellness/Digital-Health.aspx)<br>
 The most influential tech event in the world—the proving grounds for breakthrough technology and innovators. An event where the world’s biggest brands do business and meet new partners, and the sharpest innovators hit the stage to discover the tools and technologies lowering the cost, improving health equity, and saving lives.<br><br>
-**ViVE**<br>
+[**ViVE**](https://www.viveevent.com/)<br>
 An event where C-suite executives, senior digital health leaders and buyers, health startups and investors, government and solution providers attend to advance healthcare. Leaders who are shaping tech enabled healthcare and addressing key issues in digital health innovation. This is an event that brings exclusive high quality education and networking opportunities. Discover what the best minds in healthcare can create together <br><br>
-**iGEM Competition**<br>
+[**iGEM Competition**](https://igem.org/)<br>
 Independent non profit organization dedicated to the advancement of synthetic biology education and competition. An annual worldwide synthetic biology event aimed at undergraduate university students. Teams can engage with stakeholders and their local communities and each other through collaboration. <br><br>
  
 
