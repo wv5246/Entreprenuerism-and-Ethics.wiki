@@ -33,11 +33,13 @@ Give REAL ideas not fake ones.   Mention real companies and provide links to the
 
 ## Conferences and Competitions
 **IMSH: International Meeting on Simulation in Healthcare** <br>
-[IMSH: International Meeting on Simulation in Healthcare](https://imsh2022.org/)
+[IMSH: International Meeting on Simulation in Healthcare](https://imsh2022.org/) <br>
 A scientific conference that explores the latest innovations and best practices in healthcare simulation that healthcare professionals need to advance their skills, impact change in delivery system and practice, and, ultimately, to improve patient safety.<br><br>
 **AIMed Global Summit**<br>
+[**AIMed Global Summit**](https://ai-med.io/all-events/global-summits/)
 Healthcare event that brings 750+ medical professionals together to drive the next generation of healthcare innovation. An event where people can compare and learn about the most innovative smart health solutions alongside larger brands such as GE Healthcare, Guerbet, Fujifilm, and IBM Watson Health<br><br>
 **CES: Computer Entertainment Show Digital Health**<br>
+
 The most influential tech event in the world—the proving grounds for breakthrough technology and innovators. An event where the world’s biggest brands do business and meet new partners, and the sharpest innovators hit the stage to discover the tools and technologies lowering the cost, improving health equity, and saving lives.<br><br>
 **ViVE**<br>
 An event where C-suite executives, senior digital health leaders and buyers, health startups and investors, government and solution providers attend to advance healthcare. Leaders who are shaping tech enabled healthcare and addressing key issues in digital health innovation. This is an event that brings exclusive high quality education and networking opportunities. Discover what the best minds in healthcare can create together <br><br>
