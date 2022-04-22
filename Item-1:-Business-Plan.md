@@ -24,6 +24,8 @@ funding opportunities you found (through government, VCs, Angel investors,etc),
 co-development possibilities with other companies  (maybe you can make a nike version of your headphones)
 special conferences, trade meetings where you could present your product/service
 give aways, hackathons, promotional deals, etc.
+<br>
+Give REAL ideas not fake ones.   Mention real companies and provide links to their homepage.   For venture capital (VC) give websites and discuss why THAT VC would be interested in YOUR startup (they specialize in human computing and your headphones would fit the profile of there past investments),  Special conferences & how they fit with YOUR product/service and give URL
 ## Co-Marketing Opportunities
 ## Investors and Funding
 
@@ -41,7 +43,7 @@ An event where C-suite executives, senior digital health leaders and buyers, hea
 **iGEM Competition**<br>
 Independent non profit organization dedicated to the advancement of synthetic biology education and competition. An annual worldwide synthetic biology event aimed at undergraduate university students. Teams can engage with stakeholders and their local communities and each other through collaboration. <br><br>
  
-Give REAL ideas not fake ones.   Mention real companies and provide links to their homepage.   For venture capital (VC) give websites and discuss why THAT VC would be interested in YOUR startup (they specialize in human computing and your headphones would fit the profile of there past investments),  Special conferences & how they fit with YOUR product/service and give URL
+
 
 # D. Team
 Give a picture and a biography for each person in the leadership of your company (which are your groupmates) and discuss their strengths as it i relates to the formation of this startup tech company. Read this for more detailed discussion and example.
