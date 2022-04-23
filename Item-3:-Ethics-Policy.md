@@ -1,15 +1,11 @@
 Item 3 : Ethics Policy (minimum 500 words)
 # A. Core Items
-Enumerate the core items in your ethics policy and give details of each policy item and its meaning.
-Look at examples like Google Ethics policy 
-<br/> 
-Consider the following ideas from AI NOW report 2018:
-Expanding AI fairness byeond a focus on mathematics and statistical fairness toward issues of justice
-Accounting fo rthe many forms of labor required to create and maintain AI systems
-Committing to deeper interdisiplinarity in AI
-Analyzing race, gender and power in AI
-Developing new policy interventions and strategic litigation
-Building coalitions between researchers, civil society, and organizers within the technology sector
+1. Accountability. Your Sepsis Alert application is based on extensive research and data analysis. Our well designed product is built on true, adequate, unbiased data to avoid potentially harmful consequences. 
+2. Responsibility. Human’s life is one of our core values. We are responsible for sepsis alarm accounts created by Your Sepsis Alert that led to loss of health or life. We are trying our best to find the appropriate balance in cases where our product results may be faster, safer and more accurate than physical assessment.
+3. Availability. Your Sepsis Alert should be available for ALL patients with fever without any discrimination by race, gender, age, sexual preferences and social status.
+4. Personal privacy. The main concern for us is access to the patients’ Electronic Medical Records, containing personal information. All patients should have a right to personal information privacy, information protection and secrecy. Personal privacy and data collection should be strictly protected and regulated by appropriate agencies.
+5. Transparency. We have an ethical obligation to be transparent in our efforts and future inventions. We feel like our open-source platform will be beneficial for other medical facilities and humanity in general. We are trying to be open and honest whether things are good or bad. We are open for any communication and feedback from our customers. 
+6. Safety. We developed our product applying all principles of safety and security to avoid any negative outcomes and risks. We tested Your Sepsis Alert thoroughly and will be testing updates multiple times before deployment. We offer continuous observation, deep insight and real-time alerts, because we are responsible for our patients’ safety.
 # B. Board 
 ![](https://github.com/wv5246/Entreprenuerism-and-Ethics/blob/main/Wiki%20Images/16.-Nancy-Ham.jpeg)
 - Nancy Ham, CEO of WebPT, Nancy has a passion for promoting innovation in healthcare. Honored twice by Health Data Management as one of the 25 Most Powerful Women Thought Leaders in Health IT. BA in econ from Duke, and MBA from University of South Carolina. She has led WebPT through major achievements including reaching a 40 percent market share, launching several new product innovations, and executing two significant acquisitions.  Prior to being CEO of WebPT she was CEO of med tech companies such as: Healthagen Population Health Solutions, as well MedVentitive.  She also serves in several board and advisory roles for Blue Cross Blue Shield of Arizona, Arizona Commerce Authority, and HLM Venture Capital.
