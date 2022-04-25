@@ -1,4 +1,3 @@
-Item 3 : Ethics Policy (minimum 500 words)
 # A. Core Items
 1. **Accountability.** Your Sepsis Alert application is based on extensive research and data analysis. Our well designed product is built on true, adequate, unbiased data to avoid potentially harmful consequences. 
 2. **Responsibility.** Human’s life is one of our core values. We are responsible for sepsis alarm accounts created by Your Sepsis Alert that led to loss of health or life. We are trying our best to find the appropriate balance in cases where our product results may be faster, safer and more accurate than physical assessment.
