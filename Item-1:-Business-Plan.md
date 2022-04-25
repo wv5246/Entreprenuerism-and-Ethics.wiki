@@ -62,12 +62,12 @@ Working as a Chief Ethics Officer, Alena dedicated her time and passion to devel
 
 # E. Strategy 
 Closest Potential Competitor: [Dexcom Continous Glucose Monitoring System ](https://www.dexcom.com/)
-* There really isn't a device and application that is designed around Sepsis detection, however, similar devices such as Continous Glucose Monitor (CGM) systems exist, where a small device is typically attached to the patient's skin, which in turn send data back to a digital application and allows the patients, or their doctors to keep an eye out on their blood glucose levels. 
-<br> <br>
+* There really isn't a device and application that is designed around Sepsis detection, however, similar devices such as Continous Glucose Monitor (CGM) systems exist, where a small device is typically attached to the patient's skin, which in turn send data back to a digital application and allows the patients, or their doctors to keep an eye out on their blood glucose levels. <br><br>
+
 Case Study: 
-* [Digital Application Case Study](https://bootcamp.uxdesign.cc/i-redesigned-the-diabetes-app-i-use-every-day-this-is-why-b254e05665eb)
-* [Physical Device Case Study](https://diabetesjournals.org/clinical/article-pdf/26/3/138/498941/138.pdf)
-<br> <br>
+* [Digital Application Case Study](https://bootcamp.uxdesign.cc/i-redesigned-the-diabetes-app-i-use-every-day-this-is-why-b254e05665eb) <br>
+* [Physical Device Case Study](https://diabetesjournals.org/clinical/article-pdf/26/3/138/498941/138.pdf)<br><br>
+
 What we learned from our competitor: 
 * We need to make an application that is easy to read, navigate, and interact with not just for our patients whose ages can vary from young to the elderly, but also easy for healthcare professionals to be able to visually absorb as much information about their patients as possible. 
 * Although FDA regulations state that on-skin devices should be changed every 3 days, it can be worn for much longer (up to 30 days possibly) and still remain accurate, and with minimal irratation to the application spot. This information can help us decide how often a patient should change their device, and by prolonging the duration of which it is attached can help keep costs down for our patients, and the hospitals that provide these devices. 
