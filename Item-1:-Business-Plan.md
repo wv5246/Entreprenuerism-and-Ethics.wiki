@@ -32,14 +32,14 @@ Give REAL ideas not fake ones.   Mention real companies and provide links to the
 ## Co-Development Opportunities
 **Venture Capital for investments:** <br>
 [**OrbiMed Healthcare Fund Management**](https://www.orbimed.com/) <br>
-OrbiMed has funded and launched numerous companies in the healthcare sector. Its portfolio companies include innovators in biopharmaceuticals, medical devices, medical imaging and diagnostics, healthcare services, and healthcare IT.<br>
+OrbiMed has funded and launched numerous companies in the healthcare sector. Its portfolio companies include innovators in biopharmaceuticals, medical devices, medical imaging and diagnostics, healthcare services, and healthcare IT.<br><br>
 [**Johnson & Johnson Innovations**](https://jnjinnovation.com/) <br>
-Johnson & Johnson Innovations focuses on the development and advancement of new healthcare solutions, including pharmaceuticals, consumer products, and medical and diagnostic devices. <br>
+Johnson & Johnson Innovations focuses on the development and advancement of new healthcare solutions, including pharmaceuticals, consumer products, and medical and diagnostic devices. <br><br>
 [**Interwest Partners**](https://www.interwest.com/) <br>
-Interwest Partners focuses on investment in life sciences companies that are in the pre-clinical- and clinical-stage of product testing, as well as companies that are ready to enter the marketplace. <br>
+Interwest Partners focuses on investment in life sciences companies that are in the pre-clinical- and clinical-stage of product testing, as well as companies that are ready to enter the marketplace. <br><br>
 **Government backed investments:** <br>
 [**NIH: National Institute of Health**](https://www.nih.gov/) <br>
-NIH is the largest public funder of biomedical research in the world, investing more than $32 billion a year to enhance life, and reduce illness and disability <br>
+NIH is the largest public funder of biomedical research in the world, investing more than $32 billion a year to enhance life, and reduce illness and disability <br><br>
 ## Conferences and Competitions
 [**IMSH: International Meeting on Simulation in Healthcare**](https://imsh2022.org/) <br>
 A scientific conference that explores the latest innovations and best practices in healthcare simulation that healthcare professionals need to advance their skills, impact change in delivery system and practice, and, ultimately, to improve patient safety.<br><br>
