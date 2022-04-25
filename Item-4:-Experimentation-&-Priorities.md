@@ -26,11 +26,10 @@ Item 4 : Experimentation & Priorities
 * Send kits to customers who are willing to test our product. We can use these people to help vouch for our product’s success in marketing
 * Set up a website to allow potential customers to give input for improvements the the product
 
-restate your Strategy from the Business Proposal in terms of a series of experiments that the company will perform to test ideas.EXPRESS in DETAIL how you can cheaply create prototype (does not have to be functional...think outside box) to use in your experiments. Tell what TOOLS can you use to create your experiments. Tell how can you involve potential customers in your experiments. These Experiments will implement the measurables to see if you are successfully achieving your goals (OKRs)
 # B. Priorities
 * Testing blood scanners in different parts of the body to see if placement matters
 * Trying blood scanners vs heart rate and body temperature readers on the same body over time and checking which is more efficient
 * We should test people with different blood types and blood-related illnesses other than sepsis to see hows it affects them
 
-Give which experiment/hypothesis you will test first --as it is a high priority
+
  
