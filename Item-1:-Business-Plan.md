@@ -1,4 +1,3 @@
-Item 1 : Business Plan (minimum 500 words)
 # A. Company Name: Your Sepsis Alert
 **Your Sepsis Alert**
 # B. Long-Term Vision Statement
@@ -28,8 +27,6 @@ give aways, hackathons, promotional deals, etc.
 Give REAL ideas not fake ones.   Mention real companies and provide links to their homepage.   For venture capital (VC) give websites and discuss why THAT VC would be interested in YOUR startup (they specialize in human computing and your headphones would fit the profile of there past investments),  Special conferences & how they fit with YOUR product/service and give URL
 ## Co-Marketing Opportunities
 ## Investors and Funding
-
-## Co-Development Opportunities
 **Venture Capital for investments:** <br>
 [**OrbiMed Healthcare Fund Management**](https://www.orbimed.com/) <br>
 OrbiMed has funded and launched numerous companies in the healthcare sector. Its portfolio companies include innovators in biopharmaceuticals, medical devices, medical imaging and diagnostics, healthcare services, and healthcare IT.<br><br>
@@ -40,6 +37,7 @@ Interwest Partners focuses on investment in life sciences companies that are in 
 **Government backed investments:** <br>
 [**NIH: National Institute of Health**](https://www.nih.gov/) <br>
 NIH is the largest public funder of biomedical research in the world, investing more than $32 billion a year to enhance life, and reduce illness and disability. <br><br>
+## Co-Development Opportunities
 ## Conferences and Competitions
 [**IMSH: International Meeting on Simulation in Healthcare**](https://imsh2022.org/) <br>
 A scientific conference that explores the latest innovations and best practices in healthcare simulation that healthcare professionals need to advance their skills, impact change in delivery system and practice, and, ultimately, to improve patient safety.<br><br>
@@ -55,7 +53,6 @@ Independent non profit organization dedicated to the advancement of synthetic bi
 
 
 # D. Team
-Give a picture and a biography for each person in the leadership of your company (which are your groupmates) and discuss their strengths as it i relates to the formation of this startup tech company. Read this for more detailed discussion and example.
 
 - David Wong - Chief Culture Officer/Software Engineer <br>
 David is the Chief Culture Officer at Your Sepsis Alert. He is responsible for maintaining the companywide workplace culture, ensuring that all departments align with Your Sepsis Alert’s mission, vision and value. David is currently a senior at California State University working towards his Bachelors in  Computer Science. He has intermediate knowledge in languages such as C++, Java, C#, Python, Assembly, SML/NJ, Prolog, and SQL databases. David is passionate about helping others, and giving back to the community. He is currently working at Your Sepsis Alert as their CCO and as a backend developer focusing on security and database connectivity. David is dedicated to helping to improve the quality of healthcare services through the development of bleeding edge medical technology. David is an active member of both California State University’s IEEE club, and their Data Science club. 
