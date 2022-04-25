@@ -16,7 +16,7 @@ Your Sepsis Alert is a triage model that reduces time to antibiotic treatment, l
 * What impact does Your Sepsis Alert make? We believe it will make a significant impact in people’s health by rapid evaluation of septic patients by attending physicians. Also, it will dramatically reduce risk of having severe sepsis in patients with fever. 
 * What inspires us to create and move forward? Patient’s life is the main value for our team. Nothing is more valuable than a human life. By early recognition of sepsis we can save people’s lives. We can save and improve the quality of their lives by decreasing hospital stay and eliminating severe complications from blood infection. This is what make up our mission and our desire to work hard and move forward. 
 
-# C. External opportunites that exist
+# C. External Opportunites That Exist
 ## Co-Marketing Opportunities
 ## Investors and Funding
 **Venture Capital for investments:** <br>
