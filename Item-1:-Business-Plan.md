@@ -39,7 +39,7 @@ Johnson & Johnson Innovations focuses on the development and advancement of new 
 Interwest Partners focuses on investment in life sciences companies that are in the pre-clinical- and clinical-stage of product testing, as well as companies that are ready to enter the marketplace. <br><br>
 **Government backed investments:** <br>
 [**NIH: National Institute of Health**](https://www.nih.gov/) <br>
-NIH is the largest public funder of biomedical research in the world, investing more than $32 billion a year to enhance life, and reduce illness and disability <br><br>
+NIH is the largest public funder of biomedical research in the world, investing more than $32 billion a year to enhance life, and reduce illness and disability. <br><br>
 ## Conferences and Competitions
 [**IMSH: International Meeting on Simulation in Healthcare**](https://imsh2022.org/) <br>
 A scientific conference that explores the latest innovations and best practices in healthcare simulation that healthcare professionals need to advance their skills, impact change in delivery system and practice, and, ultimately, to improve patient safety.<br><br>
