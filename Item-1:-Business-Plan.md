@@ -69,7 +69,7 @@ Case Study:
 * [Physical Device Case Study](https://diabetesjournals.org/clinical/article-pdf/26/3/138/498941/138.pdf)<br><br>
 
 What we learned from our competitor: 
-* We need to make an application that is easy to read, navigate, and interact with not just for our patients whose ages can vary from young to the elderly, but also easy for healthcare professionals to be able to visually absorb as much information about their patients as possible. 
+* We need to make an application that is easy to read, navigate, and interact with not just for our patients whose ages can vary from young to the elderly, but also easy for healthcare professionals to be able to visually absorb as much information about their patients as possible in a short amount of time. 
 * Although FDA regulations state that on-skin devices should be changed every 3 days, it can be worn for much longer (up to 30 days possibly) and still remain accurate, and with minimal irratation to the application spot. This information can help us decide how often a patient should change their device, and by prolonging the duration of which it is attached can help keep costs down for our patients, and the hospitals that provide these devices. 
 * The main barrier for many people to obtain these devices is the high upfront costs, so we should try and aim to make our product as affordable as we can while still maintining a high reliability rate. 
 for next 3 to 5 years. In addition, please share at least one case studyu of the closest potential competitor and what you learned from it in terms of maximizing the startups potential for the future.
