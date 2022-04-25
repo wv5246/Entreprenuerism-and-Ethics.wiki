@@ -61,6 +61,14 @@ Working as a Chief Ethics Officer, Alena dedicated her time and passion to devel
 
 
 # E. Strategy 
+Closest Potential Competitor: Dexcom Continous Glucose Monitoring System
+* There really isn't a device and application that is designed around Sepsis detection, however, similar devices such as Continous Glucose Monitor (CGM) systems exist, where a small device is typically attached to the patient's skin, which in turn send data back to a digital application and allows the patients, or their doctors to keep an eye out on their blood glucose levels. 
+Case Study: 
+* [Digital Application Case Study](https://bootcamp.uxdesign.cc/i-redesigned-the-diabetes-app-i-use-every-day-this-is-why-b254e05665eb)
+* [Physical Device Case Study](https://diabetesjournals.org/clinical/article-pdf/26/3/138/498941/138.pdf)
+What we learned from our competitor: 
+* We need to make an app that is easy to read, navigate, and interact with not just for our patients whose ages can vary from young to the elderly, but also easy for healthcare professionals to be able to visually absorb as much information about their patients as possible. 
+* Although FDA regulations state that on-skin devices should be changed every 3 days, it can be worn for much longer (up to 30 days possibly) and still remain accurate, and with minimal irratation to the application spot. 
 for next 3 to 5 years. In addition, please share at least one case studyu of the closest potential competitor and what you learned from it in terms of maximizing the startups potential for the future.
 key milestones/checkpoints described by OKRs (read here about OKRS w/ Examples) as it relates to the tech product/service your company will offer.
 how to measure success metrics/measurables on your OKRs for your company. Read here about OKRs and Examples -- note Later in Item 4 you will describe experiements you will create to measure the success of your OKRs
