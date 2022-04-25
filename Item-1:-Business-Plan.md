@@ -17,14 +17,6 @@ Your Sepsis Alert is a triage model that reduces time to antibiotic treatment, l
 * What inspires us to create and move forward? Patient’s life is the main value for our team. Nothing is more valuable than a human life. By early recognition of sepsis we can save people’s lives. We can save and improve the quality of their lives by decreasing hospital stay and eliminating severe complications from blood infection. This is what make up our mission and our desire to work hard and move forward. 
 
 # C. External opportunites that exist
-here are some ideas you may consider:
-Opportunities like co-marketing (i.e. how your new headphones work great with nike shoes for a great workout)
-funding opportunities you found (through government, VCs, Angel investors,etc), 
-co-development possibilities with other companies  (maybe you can make a nike version of your headphones)
-special conferences, trade meetings where you could present your product/service
-give aways, hackathons, promotional deals, etc.
-<br>
-Give REAL ideas not fake ones.   Mention real companies and provide links to their homepage.   For venture capital (VC) give websites and discuss why THAT VC would be interested in YOUR startup (they specialize in human computing and your headphones would fit the profile of there past investments),  Special conferences & how they fit with YOUR product/service and give URL
 ## Co-Marketing Opportunities
 ## Investors and Funding
 **Venture Capital for investments:** <br>
