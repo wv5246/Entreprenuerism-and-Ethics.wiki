@@ -18,7 +18,7 @@ Your Sepsis Alert is a triage model that reduces time to antibiotic treatment, l
 
 # C. External Opportunites That Exist
 ## Co-Marketing Opportunities
-- Opportunities that can help our business expand is working with smart watch companies like Apple, FitBit, Samsung, Garmin, AmazFit, ETC. 
+- Opportunities that can help our business expand is working with smart watch companies like [Apple](https://www.apple.com/), [Fitbit](https://www.fitbit.com/global/us/home), [Samsung](https://www.samsung.com/us/), [Garmin](https://www.garmin.com/en-US/), [AmazFit](https://www.amazfit.com/us), ETC. 
 - These watches can be compatible with the Sepsis app so that they have something that is easy to keep track of your body while still having the latest tech.
 - Also being able to work with these companies to make a very own Sepsis watch so that it is not crowded with a bunch of other apps to drain better life and only use minimal power to keep the watch on longer and easier to charge while still keeping it on. 
 
