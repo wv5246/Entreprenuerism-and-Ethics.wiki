@@ -45,7 +45,7 @@ Independent non profit organization dedicated to the advancement of synthetic bi
 
 
 # D. Team
-![](https://github.com/wv5246/Entreprenuerism-and-Ethics/blob/main/Wiki%20Images/DavidWongCS230PartDResize.jpg)
+![](https://github.com/wv5246/Entreprenuerism-and-Ethics/blob/main/Wiki%20Images/DavidWongCS230PartDResize2.jpg)
 - David Wong - Chief Culture Officer/Software Engineer <br>
 David is the Chief Culture Officer at Your Sepsis Alert. He is responsible for maintaining the companywide workplace culture, ensuring that all departments align with Your Sepsis Alert’s mission, vision and value. David is currently a senior at California State University working towards his Bachelors in  Computer Science. He has intermediate knowledge in languages such as C++, Java, C#, Python, Assembly, SML/NJ, Prolog, and SQL databases. David is passionate about helping others, and giving back to the community. He is currently working at Your Sepsis Alert as their CCO and as a backend developer focusing on security and database connectivity. David is dedicated to helping to improve the quality of healthcare services through the development of bleeding edge medical technology. David is an active member of both California State University’s IEEE club, and their Data Science club. 
 
