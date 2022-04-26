@@ -62,7 +62,7 @@ Working as a Chief Ethics Officer, Alena dedicated her time and passion to devel
 
 # E. Strategy 
 Closest Potential Competitor: [Dexcom Continous Glucose Monitoring System ](https://www.dexcom.com/)
-* There really isn't a device and application that is designed around Sepsis detection, however, similar devices such as Continous Glucose Monitor (CGM) systems exist, where a small device is typically attached to the patient's skin, which in turn send data back to a digital application and allows the patients, or their doctors to keep an eye out on their blood glucose levels. <br><br>
+* There really isn't a device and application that is designed around Sepsis detection, however, similar devices such as the Dexcom Continous Glucose Monitor (CGM) systems exist, where a small device is typically attached to the patient's skin, which in turn send data back to a digital application and allows the patients, or their doctors to keep an eye out on their blood glucose levels. <br><br>
 
 Case Study: 
 * [Digital Application Case Study](https://bootcamp.uxdesign.cc/i-redesigned-the-diabetes-app-i-use-every-day-this-is-why-b254e05665eb) <br>
