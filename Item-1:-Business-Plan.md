@@ -18,7 +18,12 @@ Your Sepsis Alert is a triage model that reduces time to antibiotic treatment, l
 
 # C. External Opportunites That Exist
 ## Co-Marketing Opportunities
+- Opportunities that can help our business expand is working with smart watch companies like Apple, FitBit, Samsung, Garmin, AmazFit, ETC. 
+- These watches can be compatible with the Sepsis app so that they have something that is easy to keep track of your body while still having the latest tech.
+- Also being able to work with these companies to make a very own Sepsis watch so that it is not crowded with a bunch of other apps to drain better life and only use minimal power to keep the watch on longer and easier to charge while still keeping it on. 
+
 ## Investors and Funding
+- Like similar products, funding for our app can be found in a variety of ways. These include support from private donors, grants from the state, and scholarships. These sources of funding won't be too difficult to achieve since the concept of our app is to bring more awareness, help save lives, as well as increase the opportunities for those suffering with sepsis. <br>
 **Venture Capital for investments:** <br>
 [**OrbiMed Healthcare Fund Management**](https://www.orbimed.com/) <br>
 OrbiMed has funded and launched numerous companies in the healthcare sector. Its portfolio companies include innovators in biopharmaceuticals, medical devices, medical imaging and diagnostics, healthcare services, and healthcare IT.<br><br>
@@ -30,6 +35,7 @@ Interwest Partners focuses on investment in life sciences companies that are in 
 [**NIH: National Institute of Health**](https://www.nih.gov/) <br>
 NIH is the largest public funder of biomedical research in the world, investing more than $32 billion a year to enhance life, and reduce illness and disability. <br><br>
 ## Co-Development Opportunities
+- Our ideas and values are very compatible with [Sepsis Alliance ](https://www.sepsis.org/) which is a non profit organization whose goal is to help raise awareness on the topic. By being co-developers with Sepsis Alliance we would be able to introduce better products which will target the customers desire as well as helping the non profit grow by introducing new and unexpected ideas.
 ## Conferences and Competitions
 [**IMSH: International Meeting on Simulation in Healthcare**](https://imsh2022.org/) <br>
 A scientific conference that explores the latest innovations and best practices in healthcare simulation that healthcare professionals need to advance their skills, impact change in delivery system and practice, and, ultimately, to improve patient safety.<br><br>
