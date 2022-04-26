@@ -74,11 +74,19 @@ What we learned from our competitor:
 * We need to make an application that is easy to read, navigate, and interact with not just for our patients whose ages can vary from young to the elderly, but also easy for healthcare professionals to be able to visually absorb as much information about their patients as possible in a short amount of time. 
 * Although FDA regulations state that on-skin devices should be changed every 3 days, it can be worn for much longer (up to 30 days possibly) and still remain accurate, and with minimal irratation to the application spot. This information can help us decide how often a patient should change their device, and by prolonging the duration of which it is attached can help keep costs down for our patients, and the hospitals that provide these devices. 
 * The main barrier for many people to obtain these devices is the high upfront costs, so we should try and aim to make our product as affordable as we can while still maintining a high reliability rate. 
-for next 3 to 5 years. In addition, please share at least one case studyu of the closest potential competitor and what you learned from it in terms of maximizing the startups potential for the future.
-key milestones/checkpoints described by OKRs (read here about OKRS w/ Examples) as it relates to the tech product/service your company will offer.
-how to measure success metrics/measurables on your OKRs for your company. Read here about OKRs and Examples -- note Later in Item 4 you will describe experiements you will create to measure the success of your OKRs
-how to differentiate from other companies in the field?
-:
+* Milestone/Checkpoints: Make our app big
+  *  **OKRs:** 
+     * Year 1:
+Reach 1,000 app downloads. Gain 10,000 followers on social media and business platforms. Have 100 reviews on our app.
+Collaborate with 100+ hospitals using our app to monitor their sepsis susceptible patients.
+     * Year 2:
+Reach 5,000 app downloads. Gain 25,000 followers on social media and business platforms. Have 250 reviews on our app with 50 replies.
+     * Year 3:
+Have 100,000 worldwide sales. Increase our app to work with 5 different languages. Collab with 3 other platforms or companies.
+* The way to measure success in metrics/measurables on our OKRs for my company is by the key results from the objectives. For us, it will be how many people download and use our app, how many people leave a review for us to improve our app.
+* In the next 3-5 years something that can help differentiate ourselves from other companies is definitely having unique core values that pertain to our product image and belief. As well as keeping a positive product image and being unique with our products and ideas. Staying true to overall goals.
+
+
 
 # F. Slogan 
 - Better Future with Your Sepsis Alert
